@@ -1,0 +1,39 @@
+body{
+    background: hsl(212, 85%, 28%);   
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+     font-family: 'Outfit', sans-serif
+}
+.container {
+    background-color: white;
+    width: 320px;
+    height 320px;
+    padding: 16px;
+    border-radius:20px; ;
+    text-align: center
+
+}
+.container img{
+
+    width:288px;
+    height: 288px;
+
+    border-radius:10px ;
+}
+.container h3 {
+    color:  hsl(218, 44%, 22%)
+    margin-top: 24px;
+    font-size:22px;
+    font-weight: 700;
+  text-align: center;
+   
+} .container p {
+color:#7D889E ;
+font-size: 15px;
+font-weight: 400;
+text-align: center; 
+margin-bottom: 24px;
+
+}
